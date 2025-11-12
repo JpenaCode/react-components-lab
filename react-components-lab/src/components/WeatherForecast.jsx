@@ -1,4 +1,5 @@
 // WeatherForecast.jsx
+
 import './styles/WeatherForecast.css'
 
 const WeatherForecasts = ({day, img, imgAlt, conditions, time}) => {
